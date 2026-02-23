@@ -1,0 +1,53 @@
+{
+  "competitors_analyzed": 2,
+  "competitor_details": [
+    {
+      "name": "Buildium",
+      "headline": "Property Management Software | Buildium",
+      "cta": "Book a demo",
+      "features_emphasized": [
+        "Broad platform",
+        "General workflow automation"
+      ],
+      "pricing_presentation": "tiered",
+      "social_proof": "customer logos + case studies",
+      "weaknesses_visible": [
+        "broad messaging",
+        "limited niche specificity"
+      ]
+    },
+    {
+      "name": "AppFolio",
+      "headline": "AppFolio: Move Beyond Property Management Software",
+      "cta": "Book a demo",
+      "features_emphasized": [
+        "Broad platform",
+        "General workflow automation"
+      ],
+      "pricing_presentation": "tiered",
+      "social_proof": "customer logos + case studies",
+      "weaknesses_visible": [
+        "broad messaging",
+        "limited niche specificity"
+      ]
+    }
+  ],
+  "positioning_gap": "Competitors talk to broad businesses. Strong opportunity to target one buyer persona with pain-specific copy.",
+  "recommended_angle": "persona-specific, outcome-focused",
+  "competitor_signals": [
+    {
+      "name": "Buildium",
+      "url": "https://www.buildium.com",
+      "title": "Property Management Software | Buildium",
+      "meta_description": "See how Buildium&#039;s property management software lets you control your day-to-day tasks, offer top app experiences, and uncover new revenue.",
+      "headline": ""
+    },
+    {
+      "name": "AppFolio",
+      "url": "https://www.appfolio.com",
+      "title": "AppFolio: Move Beyond Property Management Software",
+      "meta_description": "Ditch yesterday\u2019s property management software. Learn how the AppFolio Performance Platform helps you deliver more value for residents, owners, and investors.",
+      "headline": ""
+    }
+  ]
+}

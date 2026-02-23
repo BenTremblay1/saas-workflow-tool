@@ -1,0 +1,37 @@
+{
+  "name": "MoveInOps",
+  "domain": "moveinops.com",
+  "domain_registered": false,
+  "domain_cost": 12,
+  "tagline": "Get units lease-ready on time, every time",
+  "colors": {
+    "primary": "#1E3A5F",
+    "secondary": "#2E7D32",
+    "accent": "#F57C00",
+    "cta": "#FF6D00",
+    "text": "#1A1A2E",
+    "background": "#FAFBFC",
+    "surface": "#FFFFFF"
+  },
+  "cta_button_color_rationale": "Orange (#FF6D00) creates urgency and stands out against the professional blue/green palette typical of property management software. High contrast CTA drives clicks.",
+  "headline": "Stop Losing Rent Days to Turnover Delays",
+  "subheadline": "Track vendor SLAs, manage turnover checklists, and get units move-in ready faster\u2014without the spreadsheets.",
+  "pain_points": [
+    "Coordinating multiple contractors and vendors for unit turnovers is a logistical nightmare",
+    "You're losing hundreds in daily rent for every day a unit sits vacant after turnover",
+    "Spreadsheets and phone calls can't track who's doing what, when it's due, and if it'll be done on time"
+  ],
+  "cta_text": "Get Units Lease-Ready Faster",
+  "offer_price_usd": 149,
+  "offer_label": "Launch Special",
+  "offer_terms": "First 30 days free, then $149/month for up to 50 units",
+  "offer_urgency": "Launch pricing ends in 14 days\u2014locks in your rate forever",
+  "social_proof_placeholder": "Join 12 property managers who've already cut turnover time by 40%",
+  "above_fold_elements": [
+    "Value-driven headline with specific outcome",
+    "Subheadline reinforcing the core benefit",
+    "Primary CTA button above the fold",
+    "Trust indicator showing property management focus",
+    "Minimal navigation to reduce friction"
+  ]
+}

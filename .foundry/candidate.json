@@ -1,0 +1,111 @@
+{
+  "name": "MoveInOps",
+  "url": "https://example.com/moveinops",
+  "estimated_mrr": 20000.0,
+  "mrr_confidence": "medium",
+  "industry": "Property Management",
+  "function": "Move-in readiness workflows",
+  "niche_description": "Turnover checklist and vendor coordination for small multifamily operators",
+  "estimated_mvp_days": 17,
+  "integration_count": 3,
+  "maintenance_risk": "low",
+  "competitive_density": "medium",
+  "wedge": "Unit-ready SLA tracking by contractor and property",
+  "estimated_cpc": 3.3,
+  "channel_fit": 3,
+  "adjacent_opportunities": 2,
+  "tags": [
+    "property",
+    "operations",
+    "vendor"
+  ],
+  "known_competitors": [
+    {
+      "name": "Buildium",
+      "url": "https://www.buildium.com"
+    },
+    {
+      "name": "AppFolio",
+      "url": "https://www.appfolio.com"
+    }
+  ],
+  "market_exists_signal": "property_ops_market_verified",
+  "source_type": "heuristic_fallback",
+  "id": "candidate_20260221023136341970_009",
+  "source_week": 1,
+  "source_rotation_label": "Revenue-Transparent Platforms",
+  "evidence_sources": [
+    {
+      "title": "Buildium product",
+      "url": "https://www.buildium.com",
+      "evidence_type": "incumbent_product",
+      "note": "Buildium already serves buyers in Turnover checklist and vendor coordination for small multifamily operators."
+    },
+    {
+      "title": "AppFolio product",
+      "url": "https://www.appfolio.com",
+      "evidence_type": "incumbent_product",
+      "note": "AppFolio already serves buyers in Turnover checklist and vendor coordination for small multifamily operators."
+    },
+    {
+      "title": "Buildium Property Management Platform",
+      "url": "https://www.buildium.com/property-management-software/",
+      "evidence_type": "incumbent_product",
+      "note": "Incumbent platform already serving multifamily operators with turnover workflows."
+    },
+    {
+      "title": "AppFolio Property Manager",
+      "url": "https://www.appfolio.com/property-manager",
+      "evidence_type": "incumbent_product",
+      "note": "Established property operations software with leasing and maintenance tooling."
+    },
+    {
+      "title": "Capterra Facility Management software",
+      "url": "https://www.capterra.com/facility-management-software/",
+      "evidence_type": "software_marketplace",
+      "note": "Long-standing demand from operations and property teams."
+    },
+    {
+      "title": "ServiceChannel resources",
+      "url": "https://servicechannel.com/resources/",
+      "evidence_type": "industry_content",
+      "note": "Problem awareness content and procurement education indicate demand depth."
+    }
+  ],
+  "estimated_mrr_band": {
+    "low": 13000,
+    "base": 20000,
+    "high": 27000
+  },
+  "estimated_cpc_band": {
+    "low": 2.15,
+    "base": 3.3,
+    "high": 4.46
+  },
+  "recommended_boilerplate": "github_saas_workflow_tool",
+  "boilerplate_fit_signal": "strong",
+  "boilerplate_keyword_matches": 2,
+  "boilerplate_fit_reason": "Matched 2 launch-template keyword(s) in candidate profile.",
+  "incumbent_pressure": "low",
+  "incumbent_giant_count": 0,
+  "competitor_count": 2,
+  "score_breakdown": {
+    "revenue_signal": 19,
+    "buildability": 11,
+    "maintenance_burden": 8,
+    "defensibility": 6,
+    "acquisition_cost": 5,
+    "expansion_potential": 4,
+    "market_validation": 6,
+    "evidence_strength": 9,
+    "speed_to_launch_fit": 6,
+    "competition_quality": 7,
+    "vault_adjustments": []
+  },
+  "opportunity_score": 8.1,
+  "score": 81,
+  "evidence_score": 7.5,
+  "evidence_grade": "strong",
+  "launch_fit_score": 6,
+  "discovered_at": "2026-02-21T02:31:36.346545+00:00"
+}
